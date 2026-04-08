@@ -102,4 +102,6 @@ MIT License - feel free to use this project for personal or commercial purposes.
 
 ---
 
-Made with ❤️ by [Berkin Yilmaz](https://github.com/berkinyilmaz)
+## Credits
+Original project by berkinyilmaz  
+Modified and customized by Enu-code
